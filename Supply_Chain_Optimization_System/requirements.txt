@@ -1,0 +1,8 @@
+pandas
+snscrape
+scikit-learn
+prophet
+torch
+transformers
+requests
+joblib
